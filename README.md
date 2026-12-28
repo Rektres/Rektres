@@ -1,7 +1,7 @@
 <h1 align="center">¡Hola! Soy Mateo Araneda 👋</h1>
 
 <p align="center">
-Ingeniero en Informática · Desarrollador Backend Jr. en <b>Wisetrack Corp</b><br>
+Ingeniero en Informática · Desarrollador Jr. en <b>Wisetrack Corp</b><br>
 Construyo soluciones backend, automatizo procesos y trabajo con datos para resolver problemas reales.
 </p>
 
